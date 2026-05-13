@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Helenic Works | Mi Perfil</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
     <header>
         <div class="logo">
@@ -14,7 +16,7 @@
         </div>
         <nav id="navegador">
             <ul>
-                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html">Inicio</a></li>
                 <li><a href="./contacto.html">Contacto</a></li>
                 <li><a href="./equipo.html">Equipo</a></li>
                 <li><a href="./faq.html">Dudas Frecuentes</a></li>
@@ -27,7 +29,8 @@
 
     <main>
         <div style="max-width: 600px; margin: 60px auto; padding: 40px; background: #1a1a1a; border-radius: 12px;">
-            <h1 style="text-align: center; margin-bottom: 32px;">Panel de <span style="color: var(--color-primary, #e63946);">Usuario</span></h1>
+            <h1 style="text-align: center; margin-bottom: 32px;">Panel de <span
+                    style="color: var(--color-primary, #e63946);">Usuario</span></h1>
 
             <div id="cargando" style="text-align: center;">Cargando perfil...</div>
 
@@ -42,9 +45,11 @@
                 </div>
                 <div>
                     <h3 style="margin-bottom: 12px;">Últimos pedidos</h3>
-                    <ul id="perfil-pedidos" style="list-style: none; display: flex; flex-direction: column; gap: 8px;"></ul>
+                    <ul id="perfil-pedidos" style="list-style: none; display: flex; flex-direction: column; gap: 8px;">
+                    </ul>
                 </div>
-                <button class="btn" onclick="window.location.href='./login.html'" style="margin-top: 24px; width: 100%;">Cerrar sesión</button>
+                <button class="btn" onclick="window.location.href='./login.html'"
+                    style="margin-top: 24px; width: 100%;">Cerrar sesión</button>
             </div>
         </div>
     </main>
@@ -54,7 +59,7 @@
     </footer>
 
     <script>
-        const API_URL = 'https://tp3-helenic-works.onrender.com';
+        const API_URL = 'http://localhost:3000'; // Servidor local para pruebas
 
         const cargarPerfil = async () => {
             const usuarioId = localStorage.getItem('usuarioId') || 1;
@@ -83,4 +88,5 @@
         cargarPerfil();
     </script>
 </body>
+
 </html>

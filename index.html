@@ -1,22 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+    <!-- Configuración del documento y caracteres especiales (tildes, ñ) -->
     <meta charset="UTF-8">
+    <!-- Configuración para que el sitio sea responsive (se adapte a móviles) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título que aparece en la pestaña del navegador -->
     <title>Gimnasio Helenic Works</title>
+    <!-- Vinculación del archivo de estilos CSS para el diseño -->
     <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
+    <!-- Encabezado de la página que contiene el logo y la navegación -->
     <header>
+        <!-- Título principal (puede estar oculto y usarse por SEO) -->
         <h1>Gimnasio Helenic Works</h1>
-            <div class="logo">
-                <img src="./assets/img/logo.png">
-                Helenic<span>Works</span>
-            </div>
+        <!-- Contenedor del logo y nombre del gimnasio -->
+        <div class="logo">
+            <img src="./assets/img/logo.png">
+            Helenic<span>Works</span>
+        </div>
+        <!-- Menú de navegación principal con enlaces a otras páginas -->
         <nav id="navegador">
             <ul>
-                <li><a href="./index.html">Home</a></li>
+                <li><a href="./index.html">Inicio</a></li>
                 <li><a href="./pages/contacto.html">Contacto</a></li>
                 <li><a href="./pages/equipo.html">Equipo</a></li>
                 <li><a href="./pages/faq.html">Dudas Frecuentes</a></li>
@@ -25,23 +34,35 @@
             </ul>
         </nav>
     </header>
+
+    <!-- Contenido principal de la página -->
     <main>
+        <!-- Sección 'Hero': la primera gran sección visible al entrar (banner principal) -->
         <section class="hero">
+            <!-- Contenedor para el texto del banner -->
             <div class="hero-content">
+                <!-- Título destacado -->
                 <h1 class="hero-title">Forjando<br><span>Tu Mejor Versión</span></h1>
-                <p class="hero-text">Entrena duro e inteligente. En nuestro centro de alto rendimiento trabaja y logra tu cuerpo ideal. Solo la diciplina entrega resultados</p>
+                <!-- Texto descriptivo -->
+                <p class="hero-text">Entrena duro e inteligente. En nuestro centro de alto rendimiento trabaja y logra
+                    tu cuerpo ideal. Solo la diciplina entrega resultados</p>
+                <!-- Botones de acción ('Llamados a la acción') -->
                 <div class="hero-actions">
                     <a href="./pages/pedido.html" class="btn">Empezar hoy</a>
                     <a href="./pages/servicios.html" class="btn btn-secondary" style="margin-left: 12px;">Ver clases</a>
                 </div>
             </div>
+            <!-- Contenedor para la imagen destacada del banner -->
             <div class="hero-image">
                 <img src="./assets/img/hero.jpg" alt="Interior oscuro premium de Titan Fitness">
             </div>
         </section>
     </main>
+
+    <!-- Pie de página con información de copyright -->
     <footer>
         <p>&copy; 2026 Gimnasio Helenic Works - Trabajo Práctico N°1 Programacion III - Grupo 15</p>
     </footer>
 </body>
+
 </html>

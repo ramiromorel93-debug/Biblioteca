@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Helenic Works | Equipo</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
     <header>
         <div class="logo">
@@ -14,7 +16,7 @@
         </div>
         <nav id="navegador">
             <ul>
-                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html">Inicio</a></li>
                 <li><a href="./contacto.html">Contacto</a></li>
                 <li><a href="./equipo.html" class="active">Equipo</a></li>
                 <li><a href="./faq.html">Dudas Frecuentes</a></li>
@@ -39,7 +41,7 @@
     </footer>
 
     <script>
-        const API_URL = 'https://tp3-helenic-works.onrender.com';
+        const API_URL = 'http://localhost:3000'; // Servidor local para pruebas
 
         const cargarEquipo = async () => {
             try {
@@ -67,4 +69,5 @@
         cargarEquipo();
     </script>
 </body>
+
 </html>
